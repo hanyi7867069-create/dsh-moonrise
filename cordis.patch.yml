@@ -1,0 +1,6 @@
+# dsh-moonrise bundle layer: registers the Moonrise theme in the Web client.
+# Applied after the base/web-app layers; rows here may be overridden by the
+# user's own profile patch.
+- insert:
+    - id: moonrise-theme
+      name: dsh-moonrise
