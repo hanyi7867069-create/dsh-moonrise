@@ -1,0 +1,40 @@
+{
+  "name": "dsh-moonrise",
+  "version": "0.1.0",
+  "description": "月升 Moonrise — a warm amber-on-midnight theme for the DeepSeek Harness Web UI.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "dist/client.js",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "moonrise"
+  ],
+  "license": "MIT"
+}
